@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+# raw inputs / tokened or uncurated live output (curated copies live in docs/images/)
+shots/live/
+smoke-inputs/
+# internal strategy + submission packs — not for the public repo
+SUBMIT.md
+SUBMIT-FINAL.md
+DEPLOY-VIDEO-PLAN.md
+video/
+*.mp4
+.DS_Store
