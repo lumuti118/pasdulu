@@ -1,1 +1,14 @@
-{  "rewrites": [    {      "source": "/",      "destination": "/index.html"    }  ]}
+{
+  "functions": {
+    "server.js": { "includeFiles": "{public/**,lib/size.js}" },
+    "api/**/*.js": { "includeFiles": "{public/**,lib/size.js}" }
+  },
+  "rewrites": [{ "source": "/", "destination": "/index.html" }]
+}
+
+
+
+
+
+
+
